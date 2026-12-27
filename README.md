@@ -2,13 +2,13 @@
 
 ### AI-Assisted Web Developer
 
-I build modern, responsive websites and web applications by combining hands-on development with AI-assisted workflows. I focus on turning ideas into useful products, improving user experience, and learning how to build software that is reliable and maintainable.
+I build modern, responsive websites and web applications for businesses. I combine hands-on development with AI-assisted workflows to create useful digital experiences that are clear, fast, and easy to use.
 
 - 📍 Pakistan
-- 💻 Focus: web development, frontend engineering, and practical AI-powered products
-- 🧰 Working with: React, TypeScript, JavaScript, Vite, Tailwind CSS, Supabase, and IndexedDB
+- 🎯 Focus: websites for cafes, restaurants, boutiques, and small businesses
+- 💻 Building: business websites, online stores, landing pages, and customer-focused web experiences
+- 🧰 Working with: React, TypeScript, JavaScript, Vite, Tailwind CSS, Supabase, and Cloudflare
 - 🤖 Workflow: AI-assisted coding, debugging, iteration, and testing
-- 🚀 Currently building personal projects and strengthening my engineering fundamentals
 
 ---
 
@@ -21,29 +21,26 @@ I build modern, responsive websites and web applications by combining hands-on d
   <img src="https://img.shields.io/badge/Vite-181818?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-181818?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Cloudflare-181818?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
   <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## Featured Projects
+## Business Website Focus
 
-### [EVOLVE](https://github.com/qamarhusainsolgi-dev/Evolve)
-A personal growth and progression web application concept. Built with React and TypeScript, with a focus on habits, quests, character progression, and local-first personal development.
+I’m developing a portfolio of practical website concepts for:
 
-### [EVOLVE OS](https://github.com/qamarhusainsolgi-dev/evolve-os)
-The evolving development workspace for the EVOLVE product: product requirements, MVP scope, implementation roadmap, and incremental development planning.
+- ☕ **Cafes** — menus, location details, opening hours, and table/contact enquiries
+- 🍽️ **Restaurants** — food menus, ordering or reservation journeys, and clear calls to action
+- 🛍️ **Boutiques** — product collections, brand storytelling, and online shopping experiences
+- 🏪 **Small businesses** — service pages, lead generation, and WhatsApp/contact integration
 
-### [NeuroBooks](https://github.com/qamarhusainsolgi-dev/neuro-book)
-A digital reading and learning web application built with React, TypeScript, Vite, and Supabase, with an AI chat feature.
+## How I Build
 
-> Project features and status are described in each repository. I share work as it develops and avoid presenting unfinished projects as production-ready.
-
-## What I'm Improving
-
-- Building responsive, accessible, mobile-first interfaces
-- Writing and understanding maintainable React and TypeScript code
-- Debugging, testing, and validating application behavior
-- Using AI coding tools responsibly while understanding the code they generate
-- Turning practical ideas into useful web products
+- Mobile-first, responsive layouts
+- Clear navigation and conversion-focused user journeys
+- Accessible, maintainable React and TypeScript code
+- AI-assisted development with human review, debugging, and testing
+- Careful checks of business details and claims before launch
 
 ## Connect
 
@@ -51,4 +48,4 @@ A digital reading and learning web application built with React, TypeScript, Vit
 
 ---
 
-*Learning by building. Improving with every iteration.*
+*Building useful websites for real businesses — one project at a time.*
